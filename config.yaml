@@ -1,0 +1,17 @@
+course: EESC 5720 Contaminated Site Liability
+run:
+  log_level: INFO
+  title: Phase I Screening
+paths:
+  data_dir: data
+input_files:
+  phase1: phase1_databases.csv
+  historical: historical_uses.csv
+  rec: rec_screening.csv
+npwgd:
+  query: PLAYTYPE_SCREENING
+parameters:
+  property_ids:
+  - P001
+  - P002
+  - P003

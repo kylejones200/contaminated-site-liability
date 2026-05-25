@@ -1,0 +1,6 @@
+property_id,year,use,source
+P001,1920,Industrial,City directory
+P001,1965,Gas station,Sanborn map
+P001,1990,Vacant,Aerial photo
+P002,1940,Residential,Chain of title
+P003,1955,Dry cleaner,Interview

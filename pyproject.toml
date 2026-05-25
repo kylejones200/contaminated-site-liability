@@ -1,0 +1,14 @@
+[project]
+name = "contaminated-site-liability"
+version = "0.1.0"
+description = "Phase I ESA screening and NPWGD play-type liability analog"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "duckdb>=1.1",
+    "usgs-npwgd",
+]
+
+[tool.uv.sources]
+usgs-npwgd = { path = "../usgs-npwgd", editable = true }

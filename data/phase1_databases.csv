@@ -1,0 +1,7 @@
+property_id,database,listing,distance_m
+P001,NPL,No,0
+P001,RCRA,Yes,120
+P001,UST,Yes,45
+P002,NPL,No,0
+P002,State spills,Yes,15
+P003,NPL,Yes,0
